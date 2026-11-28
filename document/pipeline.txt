@@ -6,6 +6,6 @@ Object detection => trigger => stroke-type classification
 	-	3 classes:
 		+ Racket (racket head)
 		+ Player
-		+ Shuttle
+		+ Shuttlecock
 2. Trigger moment: (IoU_racket + IoU_shuttle) / IoU_shuttle > 0.8 ?
 3. Stroke-type classification: possibility of action techniques + possibility of shuttle landing position (Architecture undesigned)
